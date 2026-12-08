@@ -1,0 +1,10 @@
+Split seed 42: calibration 537 cells (451 definitive), test 537 cells (450 definitive)
+tau chosen on calibration (max F1): 0.7538%
+[calibration, tau_cal] N=451 TN=254 FP=40 FN=60 TP=97 Acc=0.7783 Spec=0.8639 Prec=0.7080 Rec=0.6178 F1=0.6599 AUC=0.7689
+[test, tau_cal]        N=450 TN=261 FP=33 FN=58 TP=98 Acc=0.7978 Spec=0.8878 Prec=0.7481 Rec=0.6282 F1=0.6829 AUC=0.8358
+[test, tau=0.5 fixed]  N=450 TN=245 FP=49 FN=45 TP=111 Acc=0.7911 Spec=0.8333 Prec=0.6937 Rec=0.7115 F1=0.7025 AUC=0.8358
+
+20 seeds: tau_cal median=0.6485% range=0.3491-0.8939%
+test F1 with tau_cal: mean=0.6516 sd=0.0280
+test F1 with tau=0.5: mean=0.6609 sd=0.0230
+test-half AUC: mean=0.7953 sd=0.0206 range=0.7523-0.8243

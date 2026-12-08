@@ -1,0 +1,5 @@
+noise floor 15, min area 15, AR >= 2.0 or C <= 0.35
+cell1126 FP | DAR 3.68% Grade C | peak 81 | Otsu 9 | candidate px 2950 | components >= 15 px: 21 [346, 288, 227, 220, 209, 198] | kept 18 | kept AR range 2.20-8.67
+cell2404 FP | DAR 2.66% Grade C | peak 52 | Otsu 6 | candidate px 6054 | components >= 15 px: 129 [247, 172, 104, 97, 93, 90] | kept 37 | kept AR range 1.00-5.60
+cell0023 FN | DAR 0.00% Grade A | peak 14 | Otsu 1 | candidate px 0 | components >= 15 px: 0 [] | kept 0 | kept AR range 0.00-0.00
+cell0478 FN | DAR 0.00% Grade A | peak 54 | Otsu 2 | candidate px 181 | components >= 15 px: 5 [47, 45, 35, 32, 15] | kept 0 | kept AR range 0.00-0.00

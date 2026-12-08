@@ -1,0 +1,7 @@
+ELPV mono definitive cells N=901 (normal=588, defective=313), tau=0.5%
+cap600   upload= 300px  Acc=0.7614  AUC=0.8020
+cap600   upload= 600px  Acc=0.6615  AUC=0.6570
+cap600   upload=1200px  Acc=0.6615  AUC=0.6621
+fixed300 upload= 300px  Acc=0.7614  AUC=0.8020
+fixed300 upload= 600px  Acc=0.7658  AUC=0.8023
+fixed300 upload=1200px  Acc=0.7669  AUC=0.8060

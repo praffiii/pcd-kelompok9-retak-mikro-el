@@ -1,0 +1,16 @@
+Device: Apple M4 | macOS-27.0.1-arm64-arm-64bit | Python 3.11.15 | OpenCV 5.1.0
+ELPV mono N=1074 | Grades: {'Grade A': 696, 'Grade B': 268, 'Grade C': 110}
+Time core pipeline (image in memory): mean=1.16 ms, median=1.07 ms
+Time incl. file read: mean=1.67 ms/img (598 img/s)
+[tegas p=0 vs p=1] N=901 TN=472 FP=116 FN=99 TP=214 | Acc=0.7614 Spec=0.8027 Prec=0.6485 Rec=0.6837 F1=0.6656 AUC=0.8020
+[p=0 vs p>=2/3] N=957 TN=472 FP=116 FN=140 TP=229 | Acc=0.7325 Spec=0.8027 Prec=0.6638 Rec=0.6206 F1=0.6415 AUC=0.7596
+Grade A vs non-A per expert score: {'0.00': {'A': 472, 'non-A': 116}, '0.33': {'A': 84, 'non-A': 33}, '0.67': {'A': 41, 'non-A': 15}, '1.00': {'A': 99, 'non-A': 214}}
+
+cell0004: N_retak=0 N_aktif=63106 DAR=0.00% Grade A | segments kept=0 | candidate px before CCL=10
+cell0002: N_retak=992 N_aktif=65952 DAR=1.50% Grade B | segments kept=5 | candidate px before CCL=1012
+cell0513: N_retak=3262 N_aktif=66809 DAR=4.88% Grade C | segments kept=12 | candidate px before CCL=3742
+
+[T4 synthetic crack] IoU=0.9151 F1=0.9557 DAR=0.6886% Grade B
+[T4 clean cell] crack px=0 DAR=0.0000% Grade A
+[T4 faint crack dI=8] IoU=0.9151 F1=0.9557 DAR=0.6886%
+[T4 crack crossing 2 busbars] IoU full GT=0.9338 | IoU active-zone GT=0.9968

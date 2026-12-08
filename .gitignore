@@ -1,0 +1,13 @@
+# Dataset (symlink or clone of ELPV)
+data
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+.DS_Store
+
+# Report and slides are submitted separately; this repo holds the source code
+laporan/
+presentasi/
+*.pptx
+scripts/export_slide_assets.py
